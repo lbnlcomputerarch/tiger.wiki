@@ -19,16 +19,16 @@ This section provides baby steps on how to use tiger with the simplest example T
 ### Example
 To check the basic information of the mapping resource requirements:
 
-`python ../tiger.py example1.ram ../arc/mesh_2x2_homo.arc i`
+`python tiger.py tcg/example1.ram arc/mesh_2x2_homo.arc i`
 
 To generate a single .qubo file:
 
-`python ../tiger.py example1.ram ../arc/mesh_2x2_homo.arc qb`
+`python tiger.py tcg/example1.ram arc/mesh_2x2_homo.arc qb`
 
 To execute generated file using _qbsolv_ and generate the solution file:
 
-`qbsolv -i example1.qubo > example1.sol`
+`qbsolv -i tcg/example1.qubo > example1.sol`
 
 To analyze the solution and calculate mapping-to-metric:
 
-`python ../tiger.py example1.ram ../arc/mesh_2x2_homo.arc qbs`
+`python tiger.py tcg/example1.ram arc/mesh_2x2_homo.arc qbs`
